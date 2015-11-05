@@ -8,7 +8,7 @@ Beside the image is the content of the settings.txt file that was used to create
 
 ## Julia Set Fractals #
 ---
-<a href="url"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_001.bmp" align="left" width="250" height="250"></a>
+<a href="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_001.bmp"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_001.bmp" align="left" width="250" height="250"></a>
 
     image-dimension-width=1024
     image-dimension-height=1024
@@ -23,7 +23,7 @@ Beside the image is the content of the settings.txt file that was used to create
     julia-calc-constant-imag=0.65
 
 ---
-<a href="url"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_002.bmp" align="left" width="250" height="250"></a>
+<a href="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_002.bmp"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_002.bmp" align="left" width="250" height="250"></a>
 
     image-dimension-width=1024
     image-dimension-height=1024
@@ -38,7 +38,7 @@ Beside the image is the content of the settings.txt file that was used to create
     julia-calc-constant-imag=0.6
 
 ---
-<a href="url"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_003.bmp" align="left" width="250" height="250"></a>
+<a href="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_003.bmp"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_003.bmp" align="left" width="250" height="250"></a>
 
     image-dimension-width=1024
     image-dimension-height=1024
