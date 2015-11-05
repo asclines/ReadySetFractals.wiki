@@ -3,7 +3,8 @@
 
 ## Julia Set Fractals #
 ---
-![](https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_001.bmp)
+<a href="url"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_001.bmp" align="left" width="250" height="250"></a>
+
     image-dimension-width=1024
     image-dimension-height=1024
     image-radius-xy=.0035
