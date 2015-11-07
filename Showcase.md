@@ -10,7 +10,7 @@ The images are sorted by formula used
 
 ## Julia Set Fractals #
 ---
-### f(z) = z^2 + (-0.4 + 0.65i)
+### f(z) = z^2 + (-0.4 + 0.65i) #
 ---
 <a href="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_1.bmp"><img src="https://raw.githubusercontent.com/asclines/ReadySetFractals/master/images/julia_set_1.bmp" align="left" width="250" height="250"></a>
 
